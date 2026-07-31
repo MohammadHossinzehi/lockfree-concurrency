@@ -1,0 +1,3 @@
+# Requirements for lock-free-concurrency
+pytest>=7.0
+pytest-cov>=3.0
